@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BLOCKSPIRE</string>
+    <string name="title_activity_main">BLOCKSPIRE</string>
+    <string name="package_name">com.blockspire.puzzle</string>
+    <string name="custom_url_scheme">com.blockspire.puzzle</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Preserve the foreground paths and inset the mark within the circular safe zone. -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-7"
+        android:scaleX="0.92" android:scaleY="0.92">
+        <path android:fillColor="#FFFFFF" android:pathData="M32,30 H45 Q50,30 50,35 V48 Q50,53 45,53 H32 Q27,53 27,48 V35 Q27,30 32,30 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M60,26 H73 Q78,26 78,31 V44 Q78,49 73,49 H60 Q55,49 55,44 V31 Q55,26 60,26 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M32,57 H45 Q50,57 50,62 V75 Q50,80 45,80 H32 Q27,80 27,75 V62 Q27,57 32,57 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M60,57 H73 Q78,57 78,62 V75 Q78,80 73,80 H60 Q55,80 55,75 V62 Q55,57 60,57 Z" />
+    </group>
+</vector>

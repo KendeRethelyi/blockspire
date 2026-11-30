@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# Android SDK configuration, signing credentials, and build outputs.
+/android/local.properties
+/android/keystore.properties
+*.jks
+*.keystore
+*.p12
+/android/.gradle/
+/android/**/build/
+
+# Attach ZIP and APK files to releases.
+/release/
