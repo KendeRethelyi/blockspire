@@ -27,8 +27,8 @@ Für die Installation als PWA öffne die GitHub-Pages-Demo direkt. Im itch.io-Em
 Ersetze `ITCH-USER` durch deinen itch.io-Namen und verwende das URL-Kürzel des angelegten Projekts.
 
 ```sh
-butler push release/BLOCKSPIRE-web-itch.zip ITCH-USER/blockspire:html5 --userversion 1.1.0
-butler push release/BLOCKSPIRE-debug.apk ITCH-USER/blockspire:android --userversion 1.1.0
+butler push release/BLOCKSPIRE-web-itch.zip kende-daniel-rethelyi/blockspire:html5 --userversion 1.1.0
+butler push release/BLOCKSPIRE-debug.apk kende-daniel-rethelyi/blockspire:android --userversion 1.1.0
 ```
 
 Mit Keystore kannst du im zweiten Befehl `BLOCKSPIRE-release.apk` verwenden. Setze nach dem ersten Push die Browser-Checkbox in der Projektmaske und prüfe, ob die Android-Datei als APK heruntergeladen wird. Beim direkten Upload über **Uploads** lässt sich die APK auch ohne Butler bereitstellen. [Butler-Kanäle](https://itch.io/docs/butler/pushing.html) · [Einzeldateien mit Butler](https://itch.io/docs/butler/single-files.html)

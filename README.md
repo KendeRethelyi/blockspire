@@ -13,11 +13,9 @@ BLOCKSPIRE is a drag-and-drop block puzzle for browsers and Android. Place piece
 
 _Ein werbefreies Blockpuzzle für Browser und Android mit lokalem Spielstand._
 
-**Live demo** · [GitHub Pages](https://GITHUB-USER.github.io/blockspire/) · [itch.io](https://ITCH-USER.itch.io/blockspire)
+**Live demo** · [GitHub Pages](https://livingpixel-pixel.github.io/blockspire/) · [itch.io](https://kende-daniel-rethelyi.itch.io/blockspire)
 
-**Android APK** · [GitHub Releases](https://github.com/GITHUB-USER/blockspire/releases/latest)
-
-<!-- Replace GITHUB-USER and ITCH-USER with the publishing accounts. -->
+**Android APK** · [GitHub Releases](https://github.com/LivingPixel-pixel/blockspire/releases/latest)
 
 ## Screenshots
 
