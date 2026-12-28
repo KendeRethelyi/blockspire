@@ -16,7 +16,7 @@ Die TypeScript-Engine trennt Spiellogik, High-DPI-Canvas-Rendering, prozedurales
 
 73 automatisierte Tests decken unter anderem Spielregeln, Speicher-Migrationen und Canvas-Geometrie ab. In 290 Monte-Carlo-Partien mit festen Seeds wurde kein Softlock erkannt. Das Ergebnis ist ein werbe- und trackingfreies Spiel mit Browser-Demo, installierbarer PWA und vollständig offline spielbarer Android-App ohne Internetberechtigung.
 
-[Live-Demo auf itch.io](https://kende-daniel-rethelyi.itch.io/blockspire) · [GitHub Pages](https://livingpixel-pixel.github.io/blockspire/) · [APK-Download](https://github.com/LivingPixel-pixel/blockspire/releases/latest) · [GitHub-Repository](https://github.com/LivingPixel-pixel/blockspire)
+[Live-Demo auf itch.io](https://kende-daniel-rethelyi.itch.io/blockspire) · [GitHub Pages](https://kenderethelyi.github.io/blockspire/) · [APK-Download](https://github.com/KendeRethelyi/blockspire/releases/latest) · [GitHub-Repository](https://github.com/KendeRethelyi/blockspire)
 
 ## English · CV
 
@@ -34,4 +34,4 @@ The TypeScript game engine is independent of the high-DPI HTML5 Canvas renderer,
 
 The project has 73 automated tests covering rules, save migration, canvas geometry, and more. Seeded Monte Carlo playthroughs found zero softlocks across 290 runs. The result is an ad-free, tracking-free browser game, installable as a PWA, and an Android build that plays fully offline without the internet permission.
 
-[Live demo on itch.io](https://kende-daniel-rethelyi.itch.io/blockspire) · [GitHub Pages](https://livingpixel-pixel.github.io/blockspire/) · [APK download](https://github.com/LivingPixel-pixel/blockspire/releases/latest) · [GitHub repository](https://github.com/LivingPixel-pixel/blockspire)
+[Live demo on itch.io](https://kende-daniel-rethelyi.itch.io/blockspire) · [GitHub Pages](https://kenderethelyi.github.io/blockspire/) · [APK download](https://github.com/KendeRethelyi/blockspire/releases/latest) · [GitHub repository](https://github.com/KendeRethelyi/blockspire)
